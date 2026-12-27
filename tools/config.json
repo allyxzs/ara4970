@@ -1,0 +1,33 @@
+{
+ "n": 4970,
+ "name": "Toy Design Planner",
+ "function": "Local toy design planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ff79c6",
+ "layout": "studio",
+ "port": 49700,
+ "defaults": [
+  28.0,
+  7.0,
+  1.0,
+  10.0
+ ],
+ "result": [
+  21.0,
+  2.1,
+  17.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned toy prototypes",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"42\" cy=\"42\" r=\"16\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"6\"/><circle cx=\"80\" cy=\"42\" r=\"16\" fill=\"#ff79c6\" opacity=\"0.45\"/><rect x=\"36\" y=\"66\" width=\"48\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"6\"/></svg>"
+}
